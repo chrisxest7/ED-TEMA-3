@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.crissystems.simplequeuemanagement.controller.QueueController" spacing="10" alignment="CENTER">
+    <TextField fx:id="nameField" promptText="Enter name"/>
+    <Button fx:id="enqueueButton" text="Enqueue"/>
+    <Button fx:id="dequeueButton" text="Dequeue"/>
+    <Label fx:id="queueStatusLabel" text="Queue size: 0"/>
+</VBox>
